@@ -11,7 +11,7 @@ int main(void)
     } while (x > 0);
     printf("%d", n);
 
-    printf("ÄãºÃ");
+    printf("ä½ å¥½");
     
     return 0;
 }

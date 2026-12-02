@@ -1,24 +1,27 @@
 /*
 题目描述:输入一个字符串，输出反序后的字符串。
 */
-#include<stdio.h>
-#include<string.h>
+#include <stdio.h>
+#include <string.h>
+
 int main(void)
 {
     char s[1000];
-    int len, i, j;
-    char t;
+    int len, i;
+    char temp;
+
+    scanf("%s", s);
 
     len = (int)strlen(s);
 
-    for (i = 0, j = len - i; i < j; i++, j--)
+    for (i = 0; i < len / 2; i++)
     {
-        t = s[i];
-        s[i] = s[j];
-        s[j] = t;
+        temp = s[i];
+        s[i] = s[len - 1 - i];
+        s[len - 1 - i] = temp;
     }
 
-    printf("%s",s);
- 
+    printf("%s", s);
+
     return 0;
 }
