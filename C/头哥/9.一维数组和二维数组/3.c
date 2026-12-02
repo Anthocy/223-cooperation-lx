@@ -7,7 +7,7 @@ int main(void)
     printf("Input m, n:");
     scanf("%d,%d",&m, &n);
     int arr[m][n];
-    //ÊäÈëÊı×é
+    //è¾“å…¥æ•°ç»„
     printf("Input %d*%d array:",m,n);
     for (int i = 0; i < m; i++)
     {

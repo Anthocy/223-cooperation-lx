@@ -18,7 +18,7 @@ int main(void)
         for (int j = 0; j < n; j++) {
             int isRowMax = 1, isColMin = 1;
 
-            /* ÅĞ¶Ï a[i][j] ÊÇ·ñÎªµÚ i ĞĞµÄ×î´óÖµ */
+            /* åˆ¤æ–­ a[i][j] æ˜¯å¦ä¸ºç¬¬ i è¡Œçš„æœ€å¤§å€¼ */
             for (int k = 0; k < n; k++)
                 if (a[i][k] > a[i][j]) 
                 {
@@ -28,7 +28,7 @@ int main(void)
             if (!isRowMax)
                 continue;
 
-            /* ÅĞ¶Ï a[i][j] ÊÇ·ñÎªµÚ j ÁĞµÄ×îĞ¡Öµ */
+            /* åˆ¤æ–­ a[i][j] æ˜¯å¦ä¸ºç¬¬ j åˆ—çš„æœ€å°å€¼ */
             for (int k = 0; k < m; k++)
                 if (a[k][j] < a[i][j])
                 {

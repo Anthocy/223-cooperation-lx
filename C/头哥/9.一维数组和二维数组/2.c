@@ -4,7 +4,7 @@ int main(void)
     int n, a;
     scanf("%d",&n);
     int arr[n];
-    //ÊäÈëÊı×é
+    //è¾“å…¥æ•°ç»„
     for (int i = 0; i < n; i++)
     {
         scanf("%d",&arr[i]);
